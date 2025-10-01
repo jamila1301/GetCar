@@ -1,0 +1,38 @@
+/* 
+  Localizable.strings
+  GetCar
+
+  Created by Jamila Mahammadli on 30.09.25.
+  
+*/
+
+"this_app_is_not_radar" = "This app is not a radar… but it detects a lot!";
+"enter_number" = "Just quietly enter the number,\nwe’ll take care of the rest!";
+"continue_with_apple" = "Continue with Apple";
+"continue_with_google" = "Continue with Google";
+"by_continuing" = "By continuing";
+"terms_of_use" = "our Terms of Use";
+"and" = "and";
+"privacy_notice" = "Privacy Notice";
+"you_accept" = "you agree to accept";
+
+"profile" = "Profile";
+"registration_date" = "Registration date:";
+"add_car" = "Add car";
+
+"about_us" = "About us";
+"contact_us" = "Contact us";
+"terms" = "Terms of use";
+"privacy" = "Privacy notice";
+"app_language" = "App language";
+"app_version" = "App version 1.0.0";
+
+"home" = "Home";
+"chat" = "Chat";
+"profile_tab" = "Profile";
+
+"language_en" = "English";
+"language_az" = "Azerbaijani";
+
+"privacy_policy" = "Privacy Policy";
+"registration_certificate" = "Registration certificate – a document confirming that the car belongs to you and is registered with the state. It contains all key information about the car – make, model, color, plate numbers – and your name.";

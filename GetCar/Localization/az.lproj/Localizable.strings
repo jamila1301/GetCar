@@ -1,0 +1,38 @@
+/* 
+  Localizable.strings
+  GetCar
+
+  Created by Jamila Mahammadli on 30.09.25.
+  
+*/
+
+"this_app_is_not_radar" = "Bu app radar deyil… amma çox şey aşkarlayır!";
+"enter_number" = "Sakitcə nömrəni yaz,\nbiz qalanını bilirik!";
+"continue_with_apple" = "Apple ilə davam et";
+"continue_with_google" = "Google ilə davam et";
+"by_continuing" = "Davam etməklə";
+"terms_of_use" = "İstifadə Şərtlərimizi";
+"and" = "və";
+"privacy_notice" = "Məxfilik Bildirişimizi";
+"you_accept" = "qəbul etmiş olursan";
+
+"profile" = "Profil";
+"registration_date" = "Qeydiyyat tarixi:";
+"add_car" = "Maşın əlavə et";
+
+"about_us" = "Haqqımızda";
+"contact_us" = "Bizimlə əlaqə";
+"terms" = "İstifadə şərtləri";
+"privacy" = "Məxfilik bildirişi";
+"app_language" = "Tətbiqin dili";
+"app_version" = "Tətbiqin versiyası 1.0.0";
+
+"home" = "Əsas səhifə";
+"chat" = "Söhbət";
+"profile_tab" = "Profil";
+
+"language_en" = "English";
+"language_az" = "Azərbaycan dili";
+
+"privacy_policy" = "Məxfilik siyasəti";
+"registration_certificate" = "Qeydiyyat şəhadətnaməsi – maşının sənə aid olduğunu və dövlət qeydiyyatında olduğunu təsdiqləyən sənəddir. Burda maşının bütün əsas məlumatları – marka, model, rəng, nömrələr – və sənin adın yazılır";
